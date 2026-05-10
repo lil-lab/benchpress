@@ -2,6 +2,8 @@
 
 BenchPress provides a unified benchmark for evaluating context compression methods across 10 diverse question-answering datasets, spanning short-context and mid-range scenarios.
 
+Paper: [No Mean Feat: Simple, Strong Baselines for Context Compression](https://arxiv.org/abs/2510.20797)
+
 The benchmark dataset is available on the Hugging Face Hub at [yairfeldman/benchpress](https://huggingface.co/datasets/yairfeldman/benchpress).
 
 Code for training the models presented in the paper is available at [lil-lab/simple-context-compression](https://github.com/lil-lab/simple-context-compression).
@@ -188,7 +190,17 @@ Each sample in the unified dataset has the following columns:
 
 ## Citation
 
-TBD
+```
+@misc{feldman2025simplecontextcompressionmeanpooling,
+      title={Simple Context Compression: Mean-Pooling and Multi-Ratio Training}, 
+      author={Yair Feldman and Yoav Artzi},
+      year={2025},
+      eprint={2510.20797},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2510.20797}, 
+}
+```
 
 ## License
 
