@@ -1,0 +1,27 @@
+[project]
+name = "benchpress"
+version = "0.1.0"
+description = "A standardized evaluation suite for context compression"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=3.0.0",
+    "transformers>=4.40.0",
+    "regex>=2024.0.0",
+]
+
+[project.optional-dependencies]
+prepare = [
+    "tqdm>=4.60.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/benchpress"]
